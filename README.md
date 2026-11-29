@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./terminal.gif" alt="Polecenie cat README.md przywołuje kota ASCII, który kradnie kursor.">
+  <img src="./extir-vortex.gif" alt="Napis EXTIR w terminalu obok obracającego się wiru ASCII.">
 </p>
